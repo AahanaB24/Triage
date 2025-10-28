@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Emergency Response",
+    "slug": "emergency-response",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#DC2626"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.emergencyresponse",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs camera access to capture emergency situations",
+        "NSPhotoLibraryUsageDescription": "This app needs photo library access to select emergency images"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#DC2626"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to capture emergency situations."
+        }
+      ]
+    ]
+  }
+}
