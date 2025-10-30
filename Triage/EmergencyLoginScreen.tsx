@@ -19,8 +19,8 @@ export default function EmergencyLoginScreen({ navigation }: any) {
     Alert.alert('Error', 'Please fill in all fields');
     return;
   }
-  // Navigate to Home screen after login
-  navigation.navigate('Home');
+  // Navigate to First Responder Dashboard
+  navigation.navigate('FirstResponderDashboard');
 };
   const handleCreateAccount = () => {
     // Navigate to create account screen
